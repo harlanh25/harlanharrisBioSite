@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Photo placeholder: Candid work photo">
+<defs><pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="28" height="28" fill="#E4DFD4"/><rect width="2" height="28" fill="#D6CFC1"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#p)"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#B9AF9C" stroke-width="2" stroke-dasharray="10 8"/>
+<g font-family="ui-monospace,Menlo,monospace" text-anchor="middle" fill="#6B6456">
+<text x="600.0" y="386.0" font-size="42" font-weight="600">PHOTO PLACEHOLDER</text>
+<text x="600.0" y="430.0" font-size="30">Candid work photo</text>
+<text x="600.0" y="466.0" font-size="21" fill="#8C8474">images/work · landscape · 3:2</text>
+</g></svg>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harlan Harris · Security Architecture &amp; AI Security</title>
+  <meta name="description" content="Harlan Harris is AVP of Security Architecture and AI Security at Fortitude Re. Nine years in security, three programs built from zero, and a former college baseball player.">
+  <meta name="theme-color" content="#F4F1EA">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Harlan Harris · Security Architecture &amp; AI Security">
+  <meta property="og:description" content="I build security programs that didn't exist before I got there.">
+  <meta property="og:image" content="/images/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="mark" href="#top" aria-label="Harlan Harris, home">H<span>H</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#building">Building</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#baseball">Baseball</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Harlan Harris &middot; Security Architecture &amp; AI Security</p>
+          <h1>I build security programs that <em>didn&rsquo;t exist</em> before I got there.</h1>
+          <p class="lede">AVP at Fortitude Re, a reinsurance company regulated by NYDFS and the Bermuda Monetary Authority. Nine years across architecture, detection engineering, and cloud security. These days I&rsquo;m securing AI agents, and building with them.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">See the work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <!-- PHOTO: replace images/portrait.svg with a professional headshot (portrait, 4:5) -->
+          <img src="/images/portrait.svg" alt="Portrait of Harlan Harris" width="800" height="1000" fetchpriority="high">
+          <figcaption><span class="dot" aria-hidden="true"></span>Thomasville, GA &middot; Remote</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <dl class="stats">
+          <div class="stat">
+            <dt>Years in security</dt>
+            <dd>9</dd>
+          </div>
+          <div class="stat">
+            <dt>Security environments built from zero</dt>
+            <dd>3</dd>
+          </div>
+          <div class="stat">
+            <dt>Mean time to detect, migrated sources</dt>
+            <dd>30m <span class="arrow" aria-label="down to">&rarr;</span> ~1m</dd>
+          </div>
+          <div class="stat">
+            <dt>Automated response plays</dt>
+            <dd>185+</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-h">
+      <div class="wrap two-col">
+        <header class="section-head">
+          <p class="kicker"><span>01</span> About</p>
+          <h2 id="about-h">Security leader. Builder. Still the guy who wants to see the logs.</h2>
+        </header>
+        <div class="prose">
+          <p>At Fortitude Re I stood up the first security stack when the company was formed, then did it twice more integrating acquisitions. I lead a team of three engineers, own the security operations budget and every vendor contract, and brief the C-suite monthly.</p>
+          <p>Most of my work now is AI security. I built that program from nothing: how AI tools get reviewed, what agents are allowed to reach, and whether anyone would notice if something went wrong. I don&rsquo;t just govern the technology. I build with it, at work and on a SaaS platform I run on Google Cloud.</p>
+          <figure class="inline-photo">
+            <!-- PHOTO: replace images/work.svg with a candid work photo (landscape, 3:2) -->
+            <img src="/images/work.svg" alt="Harlan at work" width="1200" height="800" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT I DO ============ -->
+    <section class="section capabilities" aria-labelledby="cap-h">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker"><span>02</span> What I do</p>
+          <h2 id="cap-h">Six areas, one job: make the program real, not just documented.</h2>
+        </header>
+        <ul class="cap-grid">
+          <li class="cap cap-feature">
+            <h3>AI Security</h3>
+            <p>Built an enterprise AI security program from scratch: acceptable use, risk review for AI tools and models, access controls for agents, and MCP server governance. Runtime guardrails cover approved server lists, credential handling, and where code can execute. AI platform audit logs feed the SIEM with about thirty event types mapped and detections on top, so AI activity is monitored, not spot-checked.</p>
+            <p class="tags">NIST AI RMF &middot; OWASP Top 10 for LLM Apps</p>
+          </li>
+          <li class="cap">
+            <h3>Detection &amp; Response</h3>
+            <p>Own detection coverage end to end, in GreyMatter on Chronicle. Most gaps turn out to be missing telemetry, not missing rules, so a lot of the work is upstream. Continuous adversary emulation proves the detections actually fire.</p>
+          </li>
+          <li class="cap">
+            <h3>Security Automation</h3>
+            <p>185+ response plays that enrich, pull context, and contain across CrowdStrike, Defender, and Wiz, so an analyst opens a finished case instead of a raw alert. Pipeline gates block vulns, secrets, and bad IaC before deploy.</p>
+          </li>
+          <li class="cap">
+            <h3>Cloud Security</h3>
+            <p>Wiz CNAPP across AWS and Azure covering posture, entitlements, workloads, and data. Hands-on Google Cloud. Guardrails and secure-by-default baselines.</p>
+          </li>
+          <li class="cap">
+            <h3>Architecture</h3>
+            <p>Reference architectures, standards, design reviews, and threat modeling. Designed and rolled out Zero Trust to NIST SP 800-207, with device trust as a hard requirement for access.</p>
+          </li>
+          <li class="cap">
+            <h3>Program &amp; Governance</h3>
+            <p>Budget, vendor selection and negotiation, M&amp;A due diligence and integration. NIST CSF, HIPAA, NYDFS 23 NYCRR 500, BMA. Audit and exam readiness.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SELECTED WORK ============ -->
+    <section class="section work" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker"><span>03</span> Selected work</p>
+          <h2 id="work-h">What I built, what it changed, and what it cost.</h2>
+        </header>
+
+        <article class="case">
+          <p class="case-num">A</p>
+          <div class="case-body">
+            <h3>Moving detection onto the live log pipeline</h3>
+            <p>We were detecting after logs landed in the SIEM, so everything waited on ingestion. I moved detection onto the live pipeline so rules evaluate as events stream through, and shifted retention to cold storage to cut the cost of indexing everything. Sources include GitHub, Windows event logs, CloudTrail, VPC Flow, CrowdStrike, and AI platform audit logs.</p>
+            <blockquote>Investigation got slower in exchange for detection getting faster. I think it&rsquo;s the right trade, but it isn&rsquo;t free.</blockquote>
+          </div>
+          <p class="case-metric"><strong>30m &rarr; ~1m</strong><span>MTTD on migrated sources</span></p>
+        </article>
+
+        <article class="case">
+          <p class="case-num">B</p>
+          <div class="case-body">
+            <h3>Three security environments, built from scratch</h3>
+            <p>Stood up the first security stack at company formation: endpoint, SIEM, cloud security, data protection, and the policies and risk process behind them. Did it twice more for acquired companies across separate tenants and a separate cloud provider, and turned it into a playbook that cut onboarding time on the second deal.</p>
+            <blockquote>The difference between a pattern and a standard is whether anyone can actually adopt it.</blockquote>
+          </div>
+          <p class="case-metric"><strong>3&times;</strong><span>formation plus two acquisitions</span></p>
+        </article>
+
+        <article class="case">
+          <p class="case-num">C</p>
+          <div class="case-body">
+            <h3>CI/CD security gates that actually block</h3>
+            <p>Moved pipeline controls from monitor-only to blocking pull requests with security findings. Then built detections for people getting around the gate: ruleset bypasses, branch protection changes, admin overrides. If someone needs to bypass, fine, but it shouldn&rsquo;t be silent.</p>
+            <blockquote>A gate people resent becomes a gate people route around.</blockquote>
+          </div>
+          <p class="case-metric"><strong>Monitor &rarr; Block</strong><span>with bypass detection</span></p>
+        </article>
+
+        <article class="case">
+          <p class="case-num">D</p>
+          <div class="case-body">
+            <h3>AI agents my security team uses every day</h3>
+            <p>Built agents in Claude and OpenAI grounded in our log flows, security policies, and procedures, so an analyst can ask a question mid-investigation instead of digging through a wiki. Also built an agent for the enterprise resilience program that holds business continuity documentation.</p>
+          </div>
+          <p class="case-metric"><strong>Daily</strong><span>use across the whole team</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ BUILDING ============ -->
+    <section class="section building" id="building" aria-labelledby="build-h">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker"><span>04</span> Building</p>
+          <h2 id="build-h">Things I ship outside the day job.</h2>
+        </header>
+
+        <div class="build-grid">
+          <article class="product">
+            <div class="product-top">
+              <p class="badge"><span class="dot" aria-hidden="true"></span>Live, paying customers</p>
+              <h3>AutoClip</h3>
+              <p class="product-sub">Co-founder &middot; <a href="https://autoclip.cloud" rel="noopener">autoclip.cloud</a></p>
+            </div>
+            <p>A SaaS platform that turns podcast and video content into publishable clips automatically. I own the architecture, infrastructure, and security design end to end. Used by multiple podcast networks, publishing to YouTube, Transistor, Buzzsprout, and Spreaker, with Google OAuth verification approved for sensitive YouTube scopes.</p>
+            <ul class="stack" aria-label="AutoClip stack">
+              <li>Cloud Run</li><li>Flask</li><li>Cloud SQL Postgres</li><li>NVIDIA L4 GPU workers</li><li>Cloud Tasks</li><li>GCS</li><li>Stripe</li><li>Claude Sonnet</li>
+            </ul>
+          </article>
+
+          <div class="build-side">
+            <article class="mini">
+              <h3>Mitnick</h3>
+              <p>An AI assistant tied to our actual standards, regulatory references, and procedures. The whole security team uses it for incident handling, close notes, risk acceptances, and review documentation.</p>
+            </article>
+            <article class="mini">
+              <h3>CISM &amp; AAISM study tooling</h3>
+              <p>A custom practice app with 831 CISM questions and a growing AAISM bank. Built it, used it, passed the CISM in 2026.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section experience" id="experience" aria-labelledby="exp-h">
+      <div class="wrap two-col">
+        <header class="section-head">
+          <p class="kicker"><span>05</span> Experience</p>
+          <h2 id="exp-h">Nine years, from alert queues to the C-suite.</h2>
+        </header>
+        <ol class="timeline">
+          <li>
+            <p class="when">2023 &ndash; Present</p>
+            <h3>Fortitude Re</h3>
+            <p class="role">AVP, Security Architect Engineer &amp; AI Security</p>
+            <p>Promoted to AVP in 2025. Lead three engineers across data protection, AI security, and security operations, plus contractors. Own the security operations budget and every vendor relationship, including pricing and renewals.</p>
+          </li>
+          <li>
+            <p class="when">2022 &ndash; 2023</p>
+            <h3>ServiceMaster Brands</h3>
+            <p class="role">Senior Security Engineer</p>
+            <p>Ran the MSSP relationship across a multi-brand franchise environment and pushed back when escalation quality slipped. Drove vulnerability remediation and built the monthly CISO report.</p>
+          </li>
+          <li>
+            <p class="when">2019 &ndash; 2022</p>
+            <h3>Brooks Rehabilitation</h3>
+            <p class="role">Security Specialist</p>
+            <p>Endpoint and email alert queues in CrowdStrike, Proofpoint, and Forcepoint in a HIPAA environment. Ran DLP, security awareness, and phishing simulations across a distributed clinical footprint. Chaired the Change Advisory Board.</p>
+          </li>
+          <li>
+            <p class="when">2018 &ndash; 2019</p>
+            <h3>Valdosta State University</h3>
+            <p class="role">Information Security Intern</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="wrap">
+        <div class="creds">
+          <h3 class="creds-title">Certifications &amp; education</h3>
+          <ul>
+            <li><strong>CISM</strong> Certified Information Security Manager</li>
+            <li><strong>CompTIA Security+</strong></li>
+            <li><strong>AAISM</strong> AI Security Management <em>in progress</em></li>
+            <li><strong>CISSP</strong> <em>in progress</em></li>
+            <li><strong>B.S. Cybersecurity</strong> Valdosta State University</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BASEBALL ============ -->
+    <section class="section baseball" id="baseball" aria-labelledby="ball-h">
+      <div class="wrap ball-grid">
+        <div class="ball-copy">
+          <p class="kicker"><span>06</span> Before security</p>
+          <h2 id="ball-h">College baseball, and an academic hall of fame.</h2>
+          <p>I played college baseball at St. Johns River State College and Valdosta State University, and was inducted into the academic hall of fame. It isn&rsquo;t a footnote. It&rsquo;s where I learned how I work.</p>
+          <blockquote class="ball-quote">Playing a sport while finishing a technical degree taught me more about managing competing priorities than any job has.</blockquote>
+          <ul class="schools">
+            <li><span class="school-name">St. Johns River State College</span><span class="school-note">College baseball</span></li>
+            <li><span class="school-name">Valdosta State University</span><span class="school-note">College baseball &middot; B.S. Cybersecurity</span></li>
+            <li><span class="school-name">Academic Hall of Fame</span><span class="school-note">Student-athlete honor</span></li>
+          </ul>
+        </div>
+        <div class="ball-photos">
+          <figure class="ball-main">
+            <!-- PHOTO: replace images/baseball-action.svg with an action shot (portrait, 4:5) -->
+            <img src="/images/baseball-action.svg" alt="Harlan playing college baseball" width="1000" height="1250" loading="lazy">
+          </figure>
+          <figure class="ball-second">
+            <!-- PHOTO: replace images/baseball-team.svg with a team or hall of fame photo (landscape, 3:2) -->
+            <img src="/images/baseball-team.svg" alt="Harlan with his team" width="1200" height="800" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OFF THE CLOCK ============ -->
+    <section class="section life" aria-labelledby="life-h">
+      <div class="wrap life-grid">
+        <figure class="life-photo">
+          <!-- PHOTO: replace images/off-the-clock.svg with golf, family, or life (landscape, 4:3) -->
+          <img src="/images/off-the-clock.svg" alt="Harlan off the clock" width="1200" height="900" loading="lazy">
+        </figure>
+        <div>
+          <p class="kicker"><span>07</span> Off the clock</p>
+          <h2 id="life-h">Thomasville, Georgia.</h2>
+          <p>Married, one son, with a second on the way. Fridays are for junior PGA, T-ball, and soccer. I golf at Glen Arven (badly), lift at a local gym, run <strong>DoakTalk</strong>, a YouTube channel on FSU football, and produce a show called <strong>Double Fries No Slaw</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <p class="kicker"><span>08</span> Contact</p>
+        <h2 id="contact-h">Building something that needs securing? <em>Let&rsquo;s talk.</em></h2>
+        <ul class="contact-links">
+          <li><a href="mailto:harlanhgharris@gmail.com"><span>Email</span>harlanhgharris@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/harlan-harris-9ab348135" rel="noopener"><span>LinkedIn</span>in/harlan-harris</a></li>
+          <li><a href="https://github.com/harlanh25" rel="noopener"><span>GitHub</span>harlanh25</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Harlan Harris</p>
+      <p>Hand-built. No trackers, no cookies, no JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
