@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Photo placeholder: Professional headshot">
-<defs><pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="28" height="28" fill="#E4DFD4"/><rect width="2" height="28" fill="#D6CFC1"/></pattern></defs>
-<rect width="800" height="1000" fill="url(#p)"/>
-<rect x="24" y="24" width="752" height="952" fill="none" stroke="#B9AF9C" stroke-width="2" stroke-dasharray="10 8"/>
-<g font-family="ui-monospace,Menlo,monospace" text-anchor="middle" fill="#6B6456">
-<text x="400.0" y="486.0" font-size="28" font-weight="600">PHOTO PLACEHOLDER</text>
-<text x="400.0" y="530.0" font-size="20">Professional headshot</text>
-<text x="400.0" y="566.0" font-size="16" fill="#8C8474">images/portrait · portrait · 4:5</text>
-</g></svg>

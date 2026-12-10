@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img" aria-label="Photo placeholder: Baseball action shot">
-<defs><pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="28" height="28" fill="#E4DFD4"/><rect width="2" height="28" fill="#D6CFC1"/></pattern></defs>
-<rect width="1000" height="1250" fill="url(#p)"/>
-<rect x="24" y="24" width="952" height="1202" fill="none" stroke="#B9AF9C" stroke-width="2" stroke-dasharray="10 8"/>
-<g font-family="ui-monospace,Menlo,monospace" text-anchor="middle" fill="#6B6456">
-<text x="500.0" y="611.0" font-size="35" font-weight="600">PHOTO PLACEHOLDER</text>
-<text x="500.0" y="655.0" font-size="25">Baseball action shot</text>
-<text x="500.0" y="691.0" font-size="18" fill="#8C8474">images/baseball-action · portrait · 4:5</text>
-</g></svg>

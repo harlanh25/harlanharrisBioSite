@@ -17,14 +17,15 @@ Personal site for Harlan Harris. Plain HTML and CSS, no framework, no build step
 
 Open `index.html`, find the section, change the text, commit. Netlify redeploys automatically on push to the main branch, and builds a preview for every pull request.
 
-## Swapping a photo
+## Photos
 
-1. Export the photo as `.jpg` or `.webp`, about 2000px on the long side.
-2. Put it in `images/` (e.g. `images/portrait.jpg`).
-3. In `index.html`, search for `PHOTO:` to find the slot and change the `src` (e.g. `/images/portrait.svg` → `/images/portrait.jpg`). Update the `width`/`height` attributes to the photo's real size and the `alt` text to describe it.
-4. Photos are cropped to fit their frame automatically (`object-fit: cover`), so the exact size doesn't matter.
+All photos live in `images/` as compressed `.webp` files. To swap or add one:
 
-Slots: `portrait` (hero headshot), `work` (candid at work), `baseball-action`, `baseball-team`, `off-the-clock`.
+1. Put the new file in `images/` (`.jpg` or `.webp`, about 2000px on the long side is plenty).
+2. In `index.html`, find the `<img>` and change its `src`, the `width`/`height` to the photo's real size, and the `alt` text.
+3. Photos are cropped to their frame automatically (`object-fit: cover`), so exact sizes don't matter.
+
+`images/og.png` is the link preview image shown on LinkedIn, Slack, and iMessage.
 
 ## Preview locally
 
