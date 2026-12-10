@@ -312,7 +312,7 @@ h1 {
 .life strong { color: var(--ink); font-weight: 600; }
 .channels { display: grid; grid-template-columns: 1fr; gap: 0; margin-top: 28px; border-top: 1px solid var(--line); }
 @media (min-width: 700px) { .channels { grid-template-columns: repeat(2, 1fr); column-gap: 32px; } }
-.channels a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--line); text-decoration: none; transition: color .15s, padding .2s; }
+.channels a, .channels .channel { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--line); text-decoration: none; transition: color .15s, padding .2s; }
 .channels a:hover { color: var(--accent); padding-left: 6px; }
 .channels span { font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 
